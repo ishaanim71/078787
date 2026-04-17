@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>Events</title>
+        <style>
+    body.dark{
+    background-color: black;
+    color: white;
+    }
+    button{
+        display:block;
+        margin:5px;
+        color:aquamarine
+    }
+    .TextEntry{
+        margin-top:12px;
+        margin-bottom:15px;
+        color:aquamarine
+    }
+        </style>
+    </head>
+    <body>
+        <h1>The basement</h1>
+        <p id="story">A monster is in the basement</p>
+        <button onclick="goDark()">Get in the mood</button>
+        <div class="TextEntry">Type your name if you dare:<input type="text" id="nameInput"></div>
+        <button onclick="typeandScream()">Please dont click me</button>
+        <button onclick="Finishthestory()">Tell me what happened</button>
+<script>
+    function typeandScream() {
+        var person=document.getElementById("nameInput").value;
+        alert("I told you not to do that " + person);
+    }
+function goDark() {
+   document.body.className="dark";
+}
+function Finishthestory() {
+    document.getElementById("story").innerHTML="The monster in the basement was all along!";
+}
+
+</script>
+
+    </body>
+</html>
